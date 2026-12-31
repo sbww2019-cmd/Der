@@ -1,0 +1,41 @@
+{
+  "app": "DeYao",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "published_at": "2026-12-31T10:29:03Z",
+  "skills_manifest": "https://raw.githubusercontent.com/sbww2019-cmd/skills/main/manifest.json",
+  "assets": [
+    {
+      "platform": "mac-arm64",
+      "label": "macOS (Apple Silicon / M系列)",
+      "file": "DeYao-1.0.0-mac-arm64.dmg",
+      "bytes": 103131840,
+      "sha256": "32c9f75f32189cad763afffd965c653a77b7a2d2b8a6e63949219fddf93ae6f4",
+      "url": "https://github.com/sbww2019-cmd/Der/releases/download/v1.0.0/DeYao-1.0.0-mac-arm64.dmg"
+    },
+    {
+      "platform": "mac-x64",
+      "label": "macOS (Intel 处理器)",
+      "file": "DeYao-1.0.0-mac-x64.dmg",
+      "bytes": 111010697,
+      "sha256": "6c3d256c759e59c59102b54dbb075802f083d4e957dff5a18d226c5ae6bf71c7",
+      "url": "https://github.com/sbww2019-cmd/Der/releases/download/v1.0.0/DeYao-1.0.0-mac-x64.dmg"
+    },
+    {
+      "platform": "win-x64-exe",
+      "label": "Windows 64位（安装版）",
+      "file": "DeYao-1.0.0-win-x64.exe",
+      "bytes": 84684633,
+      "sha256": "6b8814f96d3a27b23a5052e2ab143396b8b4bb267c9c4842bbda68cb9c5e71f2",
+      "url": "https://github.com/sbww2019-cmd/Der/releases/download/v1.0.0/DeYao-1.0.0-win-x64.exe"
+    },
+    {
+      "platform": "win-x64-zip",
+      "label": "Windows 64位（绿色免装版）",
+      "file": "DeYao-1.0.0-win-x64.zip",
+      "bytes": 114966146,
+      "sha256": "c9fd2a0057417a57c8602745236e6c3d2ce260283b67458e5b068b3ea7bc6304",
+      "url": "https://github.com/sbww2019-cmd/Der/releases/download/v1.0.0/DeYao-1.0.0-win-x64.zip"
+    }
+  ]
+}
